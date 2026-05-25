@@ -1,0 +1,28 @@
+# Compiled output
+*.exe
+*.o
+*.out
+scheduler
+
+# Saved results
+scheduler_results.txt
+
+# Editor backup files
+*.save
+*.bak
+*.swp
+*.swo
+*~
+
+# VS Code
+.vscode/
+
+# Dev-C++ / Code::Blocks project files
+*.dev
+*.cbp
+*.layout
+*.depend
+
+# Windows thumbnails and system files
+Thumbs.db
+Desktop.ini
